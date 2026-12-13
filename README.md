@@ -1,5 +1,13 @@
 # DEC AI ("Hey Deck")
 
+**DEC AI is a personal Android voice assistant created by Destiny Eke, also known publicly as Brainy Dec.** It combines on-device Android capabilities with a cloud-connected Python backend.
+
+- **Creator / maintainer:** Destiny Eke (Brainy Dec)
+- **Project:** DEC AI — personal Android voice assistant
+- **Store and brand website:** https://brainydecstore-frontend.onrender.com/
+- **GitHub:** https://github.com/Brainydec
+- **Source code:** https://github.com/Brainydec/Dec-AI
+
 Personal voice assistant for Android (built for a Redmi 13C, 4 GB RAM) with a small Python backend.
 Everything can be built and deployed from a phone: GitHub Actions builds the APK, Render hosts the backend.
 
@@ -48,3 +56,10 @@ persistent chat history across app restarts, local LLM, Windows companion and sm
 tool/action protocol in `backend/app/brain.py` and `Executor.kt` is where they plug in), InCallService
 (answer/reject uses `TelecomManager`, which works without being the default dialer), a WebSocket client in the app
 (the `/ws` endpoint exists; the app uses HTTPS POST).
+
+## About the creator and project
+
+DEC AI is part of the Brainy Dec technology work associated with Destiny Eke. The project repository documents
+the Android application, its Python backend, supported capabilities, platform requirements and current limitations.
+
+For a concise public identity and project description, see [docs/SEO_IDENTITY.md](docs/SEO_IDENTITY.md).
